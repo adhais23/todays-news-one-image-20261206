@@ -1,0 +1,5 @@
+kit/
+kit.tar.gz
+requirements.json
+data/atlas.bin
+__pycache__/
